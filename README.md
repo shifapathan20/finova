@@ -318,26 +318,11 @@ node -e "const F=require('./calc.js'); console.log(F.npv4(10,[30000,30000,30000,
 
 ---
 
-## 🚀 Deploy on Vercel
+## output
 
-```mermaid
-flowchart LR
-    A["Push code<br/>to GitHub"] --> B["vercel.com<br/>Add New → Project"]
-    B --> C["Import the<br/>finova repo"]
-    C --> D["Framework: Other<br/>No build command"]
-    D --> E["Deploy"]
-    E --> F["🌐 your-project.vercel.app"]
-```
+```<img width="1880" height="1037" alt="image" src="https://github.com/user-attachments/assets/404f70a4-dce2-4532-a9c8-2de06002d869" />
+<img width="1897" height="1025" alt="image" src="https://github.com/user-attachments/assets/ffeb18e4-dd78-48b5-9361-a6d255ace4f5" />
 
-1. Push this project to GitHub (`index.html` must be at the **root** of the repo).
-2. Sign in at **vercel.com** with your GitHub account.
-3. Click **Add New… → Project** and **Import** the `finova` repository.
-4. In *Configure Project*:
-   - **Framework Preset:** `Other`
-   - **Build Command:** leave empty
-   - **Output Directory:** leave empty (or `.`)
-5. Click **Deploy**. In about 30 seconds you get a live URL.
-6. Every `git push` to `main` redeploys automatically.
 
 ---
 
@@ -365,9 +350,10 @@ flowchart LR
 
 | Name | Role |
 |---|---|
-| Bhavesh Gudlani | Development & financial logic |
-| _Teammate_ | _Role_ |
-| _Teammate_ | _Role_ |
+| shifapathan | Development & financial logic |
+| sneha | _Role_ |
+| abhilasha | _Role_ |
+| ajinkya | _Role_ |
 
 **Course:** Financial Management
 **Institute:** MIT Vishwaprayag University, Solapur
