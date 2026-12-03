@@ -318,9 +318,10 @@ node -e "const F=require('./calc.js'); console.log(F.npv4(10,[30000,30000,30000,
 
 ---
 
-## output
+output
 
 ```<img width="1880" height="1037" alt="image" src="https://github.com/user-attachments/assets/404f70a4-dce2-4532-a9c8-2de06002d869" />
+
 <img width="1897" height="1025" alt="image" src="https://github.com/user-attachments/assets/ffeb18e4-dd78-48b5-9361-a6d255ace4f5" />
 
 
